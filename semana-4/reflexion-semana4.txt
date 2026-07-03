@@ -1,0 +1,8 @@
+Las tecnologías abiertas como Node.js permiten que cualquier persona o comunidad pueda crear sus propias herramientas digitales.
+Esto facilita el desarrollo de soluciones adaptadas a las necesidades de cada grupo.
+Además, al ser de código abierto, muchas personas pueden aprender, mejorar y compartir el software.
+También ayuda a reducir costos porque no es necesario pagar licencias para utilizar la tecnología.
+Las comunidades pueden trabajar de forma colaborativa y aportar nuevas ideas al proyecto.
+Esto fomenta la innovación y el aprendizaje continuo entre los participantes.
+Las herramientas creadas pueden mejorar la comunicación y la organización de iniciativas ciudadanas.
+En conclusión, Node.js es una excelente opción para desarrollar proyectos tecnológicos accesibles, colaborativos y útiles para la comunidad.
